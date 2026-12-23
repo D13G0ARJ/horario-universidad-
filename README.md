@@ -9,13 +9,17 @@ Aplicación web en **Laravel 10** para planificar los horarios de una universida
 
 ## 📸 Capturas
 
-| Inicio de sesión | Panel principal |
-|---|---|
-| ![Inicio de sesión](docs/capturas/login.jpg) | ![Panel principal](docs/capturas/panel.png) |
+![Malla de horario de una sección](docs/capturas/detalle-horario.png)
 
-| Creación de un horario | Gestión de carreras |
+| Editor de horarios (arrastrar y soltar) | Horarios registrados |
 |---|---|
-| ![Creación de un horario](docs/capturas/crear-horario.png) | ![Gestión de carreras](docs/capturas/carreras.png) |
+| ![Editor de horarios](docs/capturas/editor-horario.png) | ![Horarios registrados](docs/capturas/horarios.png) |
+
+| Panel principal | Inicio de sesión |
+|---|---|
+| ![Panel principal](docs/capturas/panel.png) | ![Inicio de sesión](docs/capturas/login.jpg) |
+
+<sub>Las capturas usan datos de ejemplo ficticios.</sub>
 
 ## ⚡ En resumen
 
