@@ -1,7 +1,30 @@
+# 📅 Sistema de Gestión de Horarios Académicos
 
-# 📅 Sistema de Gestión de Horarios Academicos
-Un sistema completo de gestión de horarios académicos desarrollado con Laravel, diseñado para instituciones educativas que necesitan organizar y administrar horarios de clases de manera eficiente.
+Aplicación web en **Laravel 10** para planificar los horarios de una universidad: asigna docentes, aulas y secciones, y **valida cada asignación para evitar choques** de horario. Incluye roles (administrador y coordinador), auditoría y exportación a PDF y Excel.
 
+![Laravel](https://img.shields.io/badge/Laravel-10-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-8.1+-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![AdminLTE](https://img.shields.io/badge/AdminLTE-3-343A40?style=for-the-badge)
+
+## 📸 Capturas
+
+| Inicio de sesión | Panel principal |
+|---|---|
+| ![Inicio de sesión](docs/capturas/login.jpg) | ![Panel principal](docs/capturas/panel.png) |
+
+| Creación de un horario | Gestión de carreras |
+|---|---|
+| ![Creación de un horario](docs/capturas/crear-horario.png) | ![Gestión de carreras](docs/capturas/carreras.png) |
+
+## ⚡ En resumen
+
+- **Qué resuelve:** armar los horarios de un período sin que un docente, un aula o una sección queden asignados dos veces a la misma hora.
+- **Cómo:** modela las relaciones docente, asignatura, sección, aula y bloque horario, y valida cada asignación antes de guardarla.
+- **Para quién:** coordinaciones académicas; el administrador gestiona usuarios y catálogos, el coordinador arma los horarios.
+- **Stack:** Laravel 10, PHP 8.1+, MySQL, Blade, AdminLTE 3 y DataTables.
+
+---
 
 ## 🌟 Introducción y Descripción del Proyecto
 
@@ -459,7 +482,7 @@ Asegúrate de que tu código siga los estándares del proyecto, esté bien docum
 
 ## 📝 Licencia
 
-Este proyecto está bajo la Licencia MIT. Consulta el archivo [LICENSE](https://www.google.com/search?q=LICENSE) para más detalles.
+Este proyecto está bajo la Licencia MIT.
 
 -----
 
