@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="docs/banner.png" alt="Gestión de Horarios: horarios universitarios sin choques" width="100%">
+
+</div>
+
 # 📅 Sistema de Gestión de Horarios Académicos
 
 Aplicación web en **Laravel 10** para planificar los horarios de una universidad: asigna docentes, aulas y secciones, y **valida cada asignación para evitar choques** de horario. Incluye roles (administrador y coordinador), auditoría y exportación a PDF y Excel.
